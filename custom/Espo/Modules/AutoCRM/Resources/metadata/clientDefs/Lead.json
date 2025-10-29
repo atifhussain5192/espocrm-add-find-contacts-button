@@ -1,0 +1,15 @@
+{
+    "controller": "crm:controllers/lead",
+    "recordViews": {
+        "detail": "autocrm:views/lead/record/detail"
+    },
+    "detailActionList": [
+        {
+            "name": "findContacts",
+            "label": "Find Contacts",
+            "actionFunction": "findContacts",
+            "handler": "autocrm:handlers/lead/find-contacts"
+        }
+    ]
+}
+

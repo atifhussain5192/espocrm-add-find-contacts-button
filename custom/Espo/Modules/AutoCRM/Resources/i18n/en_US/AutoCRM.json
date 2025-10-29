@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Find Contacts": "Find Contacts",
+        "No Email Address": "No Email Address",
+        "No Contacts Found": "No contacts found with the same email address.",
+        "Contacts Found": "Contacts Found",
+        "Loading": "Loading...",
+        "Found": "Found"
+    }
+}
+

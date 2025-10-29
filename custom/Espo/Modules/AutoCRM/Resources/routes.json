@@ -1,0 +1,12 @@
+[
+    {
+        "route": "/Lead/:id/action/findContacts",
+        "method": "post",
+        "params": {
+            "controller": "Lead",
+            "action": "findContacts",
+            "id": ":id"
+        }
+    }
+]
+
